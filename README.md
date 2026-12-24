@@ -1,0 +1,1 @@
+DuckDB SQL script that fetches a remote CSV over HTTP, deduplicates adjacent pivot keys, checks partition pruning ranges, and outputs summary counts.
